@@ -1,0 +1,22 @@
+[
+  {"q": "What caused the runaway reaction at T2 Laboratories?", "file": "t2-laboratories_2007.pdf"},
+  {"q": "Why was the T2 Laboratories reactor cooling system unable to prevent the explosion?", "file": "t2-laboratories_2007.pdf"},
+  {"q": "Why did the Synthron reactor overpressurize and release a vapor cloud?", "file": "synthron_2006.pdf"},
+  {"q": "What process change did Synthron make before the runaway reaction?", "file": "synthron_2006.pdf"},
+  {"q": "What are the explosion hazards of concentrated hydroxylamine?", "file": "concept-sciences_1999.pdf"},
+  {"q": "How did facility siting contribute to the Concept Sciences casualties?", "file": "concept-sciences_1999.pdf"},
+  {"q": "What went wrong during the fireworks disposal operation in Hawaii?", "file": "donaldson-enterprises_2011.pdf"},
+  {"q": "Why was the university laboratory explosion involving a graduate student not prevented?", "file": "texas-tech_2010.pdf"},
+  {"q": "What caused the toxic chemical vapor cloud release in Dalton, Georgia?", "file": "mfg-chemical_2004.pdf"},
+  {"q": "How did process scale-up contribute to the MFG Chemical incident?", "file": "mfg-chemical_2004.pdf"},
+  {"q": "What happened at the Morton International plant in Paterson, New Jersey?", "file": "morton-international_1998.pdf"},
+  {"q": "How did inadequate hazard communication contribute to the waste-mixing incident in Manhattan?", "file": "kaltech-industries_2002.pdf"},
+  {"q": "What caused the explosion and fire at First Chemical Corporation in Pascagoula?", "file": "first-chemical_2002.pdf"},
+  {"q": "Why did the benzoyl peroxide vacuum dryer explode?", "file": "catalyst-systems_2003.pdf"},
+  {"q": "What caused the tank explosions in Philippi, West Virginia?", "file": "midland-resource-recovery_2017.pdf"},
+  {"q": "What regulatory gaps did the CSB identify in reactive hazard coverage under OSHA PSM?", "file": "csb-reactive-hazard-study_2002.pdf"},
+  {"q": "What did the CSB recommend about the NFPA hazard rating system for reactivity?", "file": "csb-reactive-hazard-study_2002.pdf"},
+  {"q": "Which incident involved mononitrotoluene and a distillation column?", "file": "first-chemical_2002.pdf"},
+  {"q": "In which incident did operators charge all reactants at once instead of gradually?", "file": "mfg-chemical_2004.pdf"},
+  {"q": "Which incident involved a graduate student who lost fingers handling an energetic compound?", "file": "texas-tech_2010.pdf"}
+]

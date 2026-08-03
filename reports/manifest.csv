@@ -1,0 +1,13 @@
+file,title,company,location,incident_date,csb_report_no,doc_type,pages
+morton-international_1998.pdf,Chemical Manufacturing Incident,"Morton International, Inc.","Paterson, NJ",1998-04-08,1998-06-I-NJ,incident,96
+concept-sciences_1999.pdf,The Explosion at Concept Sciences: Hazards of Hydroxylamine,"Concept Sciences, Inc.","Hanover Township, PA",1999-02-19,1999-13-C-PA,incident,20
+kaltech-industries_2002.pdf,Chemical Waste-Mixing Incident,"Kaltech Industries Group, Inc.","Manhattan, New York, NY",2002-04-25,2002-02-I-NY,incident,52
+first-chemical_2002.pdf,Explosion and Fire,First Chemical Corporation,"Pascagoula, MS",2002-10-13,2003-01-I-MS,incident,80
+csb-reactive-hazard-study_2002.pdf,Improving Reactive Hazard Management,U.S. Chemical Safety and Hazard Investigation Board,,,2001-01-H,hazard_study,150
+catalyst-systems_2003.pdf,Fire and Explosion: Hazards of Benzoyl Peroxide,"Catalyst Systems, Inc.","Gnadenhutten, OH",2003-01-02,2003-03-C-OH,incident,24
+mfg-chemical_2004.pdf,Toxic Chemical Vapor Cloud Release,"MFG Chemical, Inc.","Dalton, GA",2004-04-12,2004-09-I-GA,incident,123
+synthron_2006.pdf,Runaway Chemical Reaction and Vapor Cloud Explosion,"Synthron, LLC","Morganton, NC",2006-01-31,2006-04-I-NC,incident,17
+t2-laboratories_2007.pdf,T2 Laboratories Runaway Reaction,"T2 Laboratories, Inc.","Jacksonville, FL",2007-12-19,2008-3-I-FL,incident,77
+texas-tech_2010.pdf,Texas Tech University Laboratory Explosion,Texas Tech University,"Lubbock, TX",2010-01-07,2010-05-I-TX,incident,23
+donaldson-enterprises_2011.pdf,Fireworks Disposal Explosion and Fire,"Donaldson Enterprises, Inc.","Waipahu, HI",2011-04-08,2011-06-I-HI,incident,91
+midland-resource-recovery_2017.pdf,Tank Explosions at Midland Resource Recovery,Midland Resource Recovery,"Philippi, WV",2017-05-24,2017-06-I-WV,incident,50

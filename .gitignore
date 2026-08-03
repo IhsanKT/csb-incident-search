@@ -1,0 +1,17 @@
+# Secrets -- the Gemini key lives here. Never commit.
+.env
+.streamlit/secrets.toml
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local editor / tool settings, not part of the project.
+.claude/
+
+# data/ is deliberately NOT ignored.
+#   chunks.jsonl is read at query time to build the BM25 index, so hybrid
+#     search breaks in deployment without it.
+#   chroma/ (~40 MB) lets Streamlit Community Cloud start without spending
+#     seven minutes re-embedding on every cold start.
