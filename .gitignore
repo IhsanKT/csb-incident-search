@@ -7,8 +7,10 @@ __pycache__/
 .venv/
 venv/
 
-# Local editor / tool settings, not part of the project.
+# Local editor and tool settings, not part of the project.
 .claude/
+.vscode/
+.idea/
 
 # data/ is deliberately NOT ignored.
 #   chunks.jsonl is read at query time to build the BM25 index, so hybrid
